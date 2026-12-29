@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js & TypeScript
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# Environment (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Testing & QA
+coverage/
+qa_shots/
+
+# Misc
+.DS_Store
+*.log
+.vercel

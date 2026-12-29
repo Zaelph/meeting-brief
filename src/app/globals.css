@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f6f3ec;
+  --bg-surface: #ffffff;
+  --bg-subtle: #ece6da;
+  --border-hairline: #dfd7c8;
+  --border-strong: #8e8577;
+  --ink-primary: #181714;
+  --ink-secondary: #48433b;
+  --ink-muted: #5f594f;
+  --ink-placeholder: #6c655a;
+  --accent-primary: #0f5c4d;
+  --accent-hover: #0a493d;
+  --accent-soft: #e6f2ef;
+  --amber-text: #853a0c;
+  --amber-bg: #fef3c7;
+  --amber-border: #d9a441;
+  --danger-text: #991b1b;
+  --danger-bg: #fef2f2;
+  --danger-border: #f2a2a2;
+}
+
+@theme inline {
+  --font-sans: var(--font-plex-sans), "Segoe UI", system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #cde6df;
+  color: #102a24;
+}
+
+@keyframes subtle-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.skeleton-bar {
+  animation: subtle-pulse 1.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-bar {
+    animation: none;
+    opacity: 0.7;
+  }
+}
